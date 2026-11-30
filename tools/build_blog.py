@@ -92,7 +92,7 @@ def main():
         body = (f'<div class="page-top"><article class="post"><span class="issue">ISSUE #{E(str(m["issue"]))}</span><h1>{E(m["title"])}</h1>'
                 f'<div class="meta">{nice(m["date"])} · By {E(m["author"])} · {max(1, round(words / 200))} min read</div>'
                 f'{body_html(m["md"])}{share}</article>'
-                f'<div class="post-cta"><div><b>Play it early</b><br>Become a playtester and get named in the credits.</div>'
+                f'<div class="post-cta"><div><b>Play it early</b><br>Become a playtester and get named in the credits (18+).</div>'
                 f'<div class="btns"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfuAGHpLEdJkSr7bj7zB9c6hjdYOWPPjjxjx5vicbKO80FxpA/viewform" target="_blank" rel="noopener">Become a playtester</a></div></div>'
                 f'<div class="navpost"><a href="../">&larr; All posts</a></div></div>')
         open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(
