@@ -221,3 +221,16 @@ nav.top .links a:hover{color:var(--yel);text-decoration:underline;text-decoratio
 .post h2{font-family:Bangers;font-weight:400;font-size:38px;color:var(--ink);-webkit-text-stroke:0;text-shadow:none;margin:30px 0 10px}
 .post ul{font-size:20px;line-height:1.6;margin:0 0 18px 24px}.post a{color:var(--red)}
 .post figure img{width:100%}
+
+/* Blog section headers = Steam page caption box (style A, Drew picked 28 Nov; blog match asked 1 Dec). Values from make_headers.py / Blend kit. */
+.post h2.cap{position:relative;z-index:0;display:block;margin:38px 34px 18px 0;padding:13px 80px 9px 26px;font-family:Bangers;font-weight:400;font-size:clamp(28px,3.4vw,38px);line-height:1.05;letter-spacing:.5px;text-align:left;text-transform:uppercase;color:#1c2340;-webkit-text-stroke:0;text-shadow:none;filter:drop-shadow(5px 5px 0 #0a0f18)}
+.post h2.cap::before,.post h2.cap::after,.post h2.cap .box{content:"";position:absolute;clip-path:polygon(1.4% 0,100% 5%,98.8% 100%,0 95%)}
+.post h2.cap::before{inset:-3px;background:#f8eed5;z-index:-3}
+.post h2.cap::after{inset:0;background:#1c2340;z-index:-2}
+.post h2.cap .box{inset:3px;background:#f4b82e;z-index:-1}
+.post h2.cap span{position:relative}
+.post h2.cap .pow{position:absolute;right:-30px;top:50%;width:78px;height:78px;margin-top:-42px;transform:rotate(7deg);display:grid;place-items:center;font:400 44px/1 Bangers;color:#f8eed5;-webkit-text-stroke:1.5px #1c2340;z-index:1}
+.post h2.cap .pow::before,.post h2.cap .pow::after{content:"";position:absolute;clip-path:polygon(56.0% 0.4%,60.9% 16.6%,73.0% 9.1%,73.9% 22.2%,86.2% 21.6%,82.3% 33.6%,96.3% 37.0%,84.0% 47.4%,101.2% 56.2%,80.4% 60.0%,96.9% 76.4%,73.8% 70.4%,82.9% 92.0%,64.7% 79.1%,63.6% 98.5%,52.7% 84.8%,44.4% 96.8%,38.6% 84.7%,27.4% 90.1%,26.3% 77.6%,12.4% 79.5%,19.3% 65.6%,0.7% 63.8%,17.9% 52.5%,-3.3% 43.6%,20.3% 40.3%,3.3% 23.7%,25.4% 28.9%,18.6% 10.0%,34.3% 19.1%,37.2% 4.3%,47.2% 13.7%);z-index:-1}
+.post h2.cap .pow::before{inset:0;background:#1c2340}
+.post h2.cap .pow::after{inset:5px;background:#d9452b}
+@media (max-width:520px){.post h2.cap{margin-right:24px;padding-right:58px}.post h2.cap .pow{width:58px;height:58px;margin-top:-31px;right:-22px;font-size:34px}}
